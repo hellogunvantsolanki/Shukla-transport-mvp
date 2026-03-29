@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shukla Transport - Fast, Reliable, Nationwide Logistics and Freight Services.">
+    <title>Shukla Transport | Nationwide Logistics</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <i class="fa-solid fa-truck-fast move-truck-loader text-accent" style="font-size: 3rem;"></i>
+            <div class="loader-track">
+                <div class="loader-fill"></div>
+            </div>
+            <h3>Loading...</h3>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo reveal reveal-left">
+                <i class="fa-solid fa-truck-fast text-accent icon-bounce"></i>
+                Shukla <span>Transport</span>
+            </a>
+            
+            <ul class="nav-links reveal reveal-right">
+                <li><a href="#services" class="hover-underline">Services</a></li>
+                <li><a href="#calculator" class="hover-underline">Calculator</a></li>
+                <li><a href="#tracking" class="hover-underline">Track</a></li>
+                <li><a href="#about" class="hover-underline">About</a></li>
+                <li><a href="#contact" class="btn-primary-sm pulse-btn">Get a Quote</a></li>
+                <li><button id="theme-toggle" aria-label="Toggle Dark Mode" class="btn-icon theme-btn-anim"><i class="fa-solid fa-moon"></i></button></li>
+            </ul>
+
+            <div class="mobile-menu-btn reveal reveal-right">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="menu-backdrop"></div>
+    <div class="mobile-menu-overlay">
+        <div class="mobile-menu-header">
+            <div class="logo">
+                <i class="fa-solid fa-truck-fast text-accent"></i> Shukla
+            </div>
+            <button class="menu-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        
+        <button id="theme-toggle-mobile" aria-label="Toggle Dark Mode" class="btn-icon mobile-theme-btn"><i class="fa-solid fa-moon"></i> Toggle Theme</button>
+        
+        <ul class="mobile-links">
+            <li style="--delay:0.1s"><a href="#services"><i class="fa-solid fa-truck"></i> Services</a></li>
+            <li style="--delay:0.2s"><a href="#calculator"><i class="fa-solid fa-calculator"></i> Rate Calculator</a></li>
+            <li style="--delay:0.3s"><a href="#tracking"><i class="fa-solid fa-map-location-dot"></i> Track Shipment</a></li>
+            <li style="--delay:0.4s"><a href="#about"><i class="fa-solid fa-building"></i> About Us</a></li>
+            <li style="--delay:0.5s"><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-bg-anim"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="reveal reveal-up">Fast. Reliable. <span class="text-accent glow-text">Nationwide</span> Logistics.</h1>
+            
+            <p class="reveal reveal-up delay-100">Your trusted partner for freight and transportation across the country. We deliver your promises on time, every time.</p>
+            <div class="hero-buttons reveal reveal-up delay-200">
+                <a href="#contact" class="btn-primary pulse-btn hover-elevate">Request a Quote <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#tracking" class="btn-secondary zoom-hover">Track Your Shipment <i class="fa-solid fa-magnifying-glass"></i></a>
+            </div>
+        </div>
+        <a href="#services" class="scroll-down-icon bounce-anim"><i class="fa-solid fa-angle-down"></i></a>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="section bg-light">
+        <div class="container">
+            <div class="section-title text-center reveal reveal-up">
+                <h2>Our Premium Fleet</h2>
+                <div class="title-underline light"></div>
+                <p>We provide a wide range of logistics vehicles equipped for specific load requirements.</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="fleet-card float-hover reveal reveal-up delay-100">
+                    <div class="img-wrapper">
+                        <img src="assets/images/flatbed.png" alt="Flatbed Truck" loading="lazy">
+                        <div class="overlay-icon"><i class="fa-solid fa-truck-moving"></i></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Flatbed Trucks</h3>
+                        <p>Perfect for heavy, oversized cargo and construction materials. Nationwide tracking standard.</p>
+                        <a href="#contact" class="link-arrow">Book Now <i class="fa-solid fa-arrow-right slide-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="fleet-card float-hover reveal reveal-up delay-200">
+                    <div class="img-wrapper">
+                        <img src="assets/images/reefer.png" alt="Refrigerated Truck" loading="lazy">
+                        <div class="overlay-icon"><i class="fa-solid fa-snowflake"></i></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Refrigerated (Reefer)</h3>
+                        <p>Temperature-controlled transportation for perishables, pharmaceuticals, and sensitive goods.</p>
+                        <a href="#contact" class="link-arrow">Book Now <i class="fa-solid fa-arrow-right slide-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="fleet-card float-hover reveal reveal-up delay-300">
+                    <div class="img-wrapper">
+                        <img src="assets/images/box.png" alt="Box Truck" loading="lazy">
+                        <div class="overlay-icon"><i class="fa-solid fa-box"></i></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Box Trucks</h3>
+                        <p>Ideal for local distribution, retail logistics, and secure point-to-point delivery services.</p>
+                        <a href="#contact" class="link-arrow">Book Now <i class="fa-solid fa-arrow-right slide-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Rate Calculator Section -->
+    <section id="calculator" class="section">
+        <div class="container">
+            <div class="calculator-wrapper grid-2 align-center">
+                <div class="calc-text reveal reveal-left">
+                    <h2>Transparent Pricing Estimate</h2>
+                    <p>Use our interactive calculator to get an instant pricing estimate for your standard shipments. For specialized or oversized logistics, please reach out to our team.</p>
+                    <ul class="feature-list">
+                        <li class="reveal reveal-left delay-100"><i class="fa-solid fa-check-circle text-accent pulse-icon"></i> No hidden fees</li>
+                        <li class="reveal reveal-left delay-200"><i class="fa-solid fa-bolt text-accent pulse-icon"></i> Real-time calculation</li>
+                        <li class="reveal reveal-left delay-300"><i class="fa-solid fa-tags text-accent pulse-icon"></i> Volume discounts applied</li>
+                    </ul>
+                </div>
+
+                <div class="calc-card glass-panel reveal reveal-right delay-200 form-container">
+                    <form id="rate-form">
+                        <div class="input-group">
+                            <label for="weight"><i class="fa-solid fa-weight-hanging text-accent"></i> Estimated Weight <span class="label-info">(kg)</span></label>
+                            <input type="number" id="weight" placeholder="e.g. 500" min="1" required class="focused-input">
+                        </div>
+                        
+                        <div class="input-group">
+                            <label for="distance"><i class="fa-solid fa-route text-accent"></i> Total Distance <span class="label-info">(km)</span></label>
+                            <input type="number" id="distance" placeholder="e.g. 1500" min="1" required class="focused-input">
+                        </div>
+                        
+                        <div class="input-group">
+                            <label for="service"><i class="fa-solid fa-stopwatch text-accent"></i> Service Speed</label>
+                            <select id="service" class="focused-input">
+                                <option value="standard">Standard (5-7 Days)</option>
+                                <option value="express">Express (2-3 Days) +20%</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn-primary btn-block hover-elevate">Calculate Rate <i class="fa-solid fa-calculator shake-anim"></i></button>
+                    </form>
+
+                    <div id="calc-result" class="result-box hidden">
+                        <h4>Estimated Cost</h4>
+                        <div class="price">₹<span id="price-value" class="counter">0.00</span></div>
+                        <p class="small-text">*This is a preliminary estimate subject to final confirmation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awesome Shipment Tracking Mockup -->
+    <section id="tracking" class="section bg-dark text-white relative pattern-bg">
+        <div class="tracking-gradient-bg"></div>
+        <div class="container relative z-10">
+            <div class="section-title text-center reveal reveal-up">
+                <h2 class="glow-text tracking-title">Track Your Shipment</h2>
+                <div class="title-underline light"></div>
+                <p>Stay updated with our real-time GPS fleet monitoring and end-to-end visibility.</p>
+            </div>
+
+            <div class="tracking-container reveal reveal-zoom delay-100">
+                <div class="tracking-search-bar">
+                    <div class="search-icon-wrapper"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <input type="text" id="track-id" placeholder="Enter Tracking ID (e.g. SHK123456)" autocomplete="off">
+                    <button id="track-btn" class="btn-accent pulse-btn">Track <i class="fa-solid fa-magnifying-glass"></i></button>
+                    <div class="shimmer-effect"></div>
+                </div>
+
+                <div id="tracking-result" class="tracking-status-box hidden slide-down-fade mt-4">
+                    <div class="tracking-header">
+                        <h3>Status for: <span id="display-track-id" class="text-accent track-font"></span></h3>
+                        <span class="status-badge" id="status-badge">In Transit</span>
+                    </div>
+                    
+                    <div class="progress-wrapper">
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" id="progress-fill">
+                                <i class="fa-solid fa-truck-fast text-accent truck-indicator filter-shadow" id="truck-icon"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="progress-steps text-white">
+                            <div class="step active reveal reveal-up delay-100">
+                                <div class="step-icon float-icon"><i class="fa-solid fa-box-open"></i></div>
+                                <span>Processing</span>
+                            </div>
+                            <div class="step" id="step-transit">
+                                <div class="step-icon float-icon delay-100"><i class="fa-solid fa-road"></i></div>
+                                <span>In Transit</span>
+                            </div>
+                            <div class="step" id="step-delivery">
+                                <div class="step-icon float-icon delay-200"><i class="fa-solid fa-house-circle-check"></i></div>
+                                <span>Delivered</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tracking-details reveal reveal-up delay-200">
+                        <div class="detail-item"><i class="fa-solid fa-circle-arrow-right text-accent bounce-right"></i> <strong>Origin:</strong> Mumbai Hub</div>
+                        <div class="detail-item"><i class="fa-solid fa-location-dot text-accent bounce-down"></i> <strong>Destination:</strong> Delhi Hub</div>
+                        <div class="detail-item"><i class="fa-regular fa-calendar-check text-accent pulse-icon"></i> <strong>Est. Delivery:</strong> <span id="est-date"></span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Signals Section -->
+    <section id="about" class="section bg-light">
+        <div class="container">
+            <div class="section-title text-center reveal reveal-up">
+                <h2>Why Choose Us</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- Certifications -->
+            <div class="trust-icons">
+                <div class="trust-item reveal reveal-zoom delay-100 float-icon"><i class="fa-solid fa-shield-halved"></i> Fully Insured</div>
+                <div class="trust-item reveal reveal-zoom delay-200 float-icon shadow-delay"><i class="fa-solid fa-award"></i> ISO 9001:2015</div>
+                <div class="trust-item reveal reveal-zoom delay-300 float-icon"><i class="fa-solid fa-stopwatch"></i> On-Time Guarantee</div>
+                <div class="trust-item reveal reveal-zoom delay-400 float-icon shadow-delay"><i class="fa-solid fa-headset"></i> 24/7 Support</div>
+            </div>
+
+            <!-- Testimonials Grid -->
+            <div class="grid-3 mt-4">
+                <div class="testimonial-card shadow-hover reveal reveal-up delay-100 wiggle-hover">
+                    <div class="quote-icon pulse-subtle"><i class="fa-solid fa-quote-left"></i></div>
+                    <p>"Shukla Transport handles all our seasonal peaks effortlessly. Their reefer trucks are always well-maintained and our goods arrive fresh."</p>
+                    <div class="author">
+                        <strong>Ramesh Patel</strong>
+                        <span>Agro Exports Director</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card shadow-hover reveal reveal-up delay-200 wiggle-hover">
+                    <div class="quote-icon pulse-subtle"><i class="fa-solid fa-quote-left"></i></div>
+                    <p>"Professional, transparent pricing, and excellent tracking. They saved us from huge delays during critical supply chain crises."</p>
+                    <div class="author">
+                        <strong>Sunita Verma</strong>
+                        <span>Supply Chain Manager</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card shadow-hover reveal reveal-up delay-300 wiggle-hover">
+                    <div class="quote-icon pulse-subtle"><i class="fa-solid fa-quote-left"></i></div>
+                    <p>"We rely on their flatbed trucks for moving heavy machinery. The drivers are well-trained and adhere strictly to safety protocols."</p>
+                    <div class="author">
+                        <strong>Vikash Sharma</strong>
+                        <span>Construction Firm CEO</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="grid-2">
+                <div class="contact-info reveal reveal-left">
+                    <h2>Get in Touch</h2>
+                    <p>Have a question or require a customized transport logistics plan? We are available around the clock to assist you.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="method hover-slide-up">
+                            <i class="fa-solid fa-phone ring-icon"></i>
+                            <div>
+                                <h4>Call Us</h4>
+                                <a href="tel:+919876543210" class="hover-text-accent">+91 98765 43210</a>
+                                <p class="small-text">Toll Free, 24/7 Support</p>
+                            </div>
+                        </div>
+                        <div class="method hover-slide-up delay-100">
+                            <i class="fa-solid fa-envelope float-icon"></i>
+                            <div>
+                                <h4>Email Us</h4>
+                                <a href="mailto:info@shuklatransport.in" class="hover-text-accent">info@shuklatransport.in</a>
+                            </div>
+                        </div>
+                        <div class="method hover-slide-up delay-200">
+                            <i class="fa-solid fa-location-dot bounce-icon"></i>
+                            <div>
+                                <h4>Headquarters</h4>
+                                <p>102 Logistics Park,<br>Mumbai, MH 400072</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper glass-panel reveal reveal-right delay-200 form-container form-border-anim">
+                    <form id="contact-form">
+                        <div class="input-group input-fade">
+                            <input type="text" placeholder="Your Name" required class="focused-input">
+                        </div>
+                        <div class="input-group input-fade delay-100">
+                            <input type="email" placeholder="Email Address" required class="focused-input">
+                        </div>
+                        <div class="input-group input-fade delay-200">
+                            <input type="tel" placeholder="Phone Number" required class="focused-input">
+                        </div>
+                        <div class="input-group input-fade delay-300">
+                            <textarea rows="4" placeholder="Your Message / Query details" required class="focused-input"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-block hover-elevate input-fade delay-400">Send Message <i class="fa-solid fa-paper-plane fly-away-hover"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand reveal reveal-up">
+                    <h3><i class="fa-solid fa-truck-fast move-right-anim"></i> Shukla <span>Transport</span></h3>
+                    <p>Delivering excellence, reliability, and speed across the nation. Your growth is our destination.</p>
+                </div>
+                <div class="footer-links reveal reveal-up delay-100">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services" class="hover-arrow"><i class="fa-solid fa-angle-right"></i> Our Fleet</a></li>
+                        <li><a href="#calculator" class="hover-arrow"><i class="fa-solid fa-angle-right"></i> Rate Calculator</a></li>
+                        <li><a href="#tracking" class="hover-arrow"><i class="fa-solid fa-angle-right"></i> Track Shipment</a></li>
+                        <li><a href="#about" class="hover-arrow"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social reveal reveal-up delay-200">
+                    <h4>Connect With Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook" class="spin-hover"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter" class="spin-hover"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn" class="spin-hover"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram" class="spin-hover"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom reveal reveal-up delay-300">
+                <p>&copy; <span id="current-year"></span> Shukla Transport. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919876543210" class="whatsapp-float reveal reveal-zoom delay-500 float-icon" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to Top"><i class="fa-solid fa-arrow-up icon-bounce"></i></button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
